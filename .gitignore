@@ -1,0 +1,6 @@
+dist/
+patcher/data/
+*.apk
+*.idsig
+*.jks
+__pycache__/
